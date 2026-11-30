@@ -17360,6 +17360,21 @@
         "observedAt": "2026-11-30T03:45:34Z",
         "cap": null
       }
+    },
+    {
+      "timestamp": "2026-11-30T14:35:06Z",
+      "bitget": {
+        "amount": 103939161.136,
+        "participants": 11045,
+        "observedAt": "2026-11-30T14:35:01Z",
+        "cap": 200000000.0
+      },
+      "gate": {
+        "amount": 152021782.27,
+        "participants": 8384,
+        "observedAt": "2026-11-30T14:35:06Z",
+        "cap": null
+      }
     }
   ]
 }

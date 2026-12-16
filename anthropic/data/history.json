@@ -17760,6 +17760,16 @@
         "cap": 200000000.0
       },
       "gate": null
+    },
+    {
+      "timestamp": "2026-12-16T03:41:30Z",
+      "bitget": {
+        "amount": 103939161.136,
+        "participants": 11045,
+        "observedAt": "2026-12-16T03:41:31Z",
+        "cap": 200000000.0
+      },
+      "gate": null
     }
   ]
 }

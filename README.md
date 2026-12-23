@@ -1,6 +1,6 @@
 # 价差监控黄页
 
-十三个交易监控工具的一站式导航页，部署于 GitHub Pages。
+十四个交易监控工具的一站式导航页，部署于 GitHub Pages。
 
 线上地址：https://surfacebuaa-maker.github.io/spread-yellow-pages/
 
@@ -21,6 +21,7 @@
 | 11 | Hyperliquid 持仓上限监控 | https://hl-limit-watch.surface-buaa139523.chatgpt.site/ |
 | 12 | PerpScope 股票合约收盘偏离监控 | https://surfacebuaa-maker.github.io/perpscope-stock-monitor/ |
 | 13 | Anthropic 认购额度监控 | https://surfacebuaa-maker.github.io/spread-yellow-pages/anthropic/ |
+| 14 | 7大交易所满费率预测器 | https://surfacebuaa-maker.github.io/funding-cap-predictor/ |
 
 ## Anthropic 认购额度监控
 

@@ -1,2 +1,10 @@
 __pycache__/
 _site/
+
+# Secrets & local files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
